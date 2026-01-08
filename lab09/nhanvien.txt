@@ -1,0 +1,8 @@
+--------------- DANH SACH NHAN VIEN ---------------
+HoTen                NgaySinh     GioiTinh   DiaChi                    PhongBan             HeSoLuong       ThamNien             LuongCoBan          
+Nguyen Van A         15/05/1990   Nam        123 Duong ABC, Ha Noi     Ky thuat Phan mem    2.5             5                    10000000            
+Le Thi B             22/11/1995   Nu         456 Pho XYZ, TP HCM       Marketing            1.8             3                    8500000             
+Tran Minh C          01/01/1985   Nam        789 Hem KL, Da Nang       Quan ly              3.2             10                   15000000            
+Pham Thu D           10/08/1998   Nu         321 Lang Moi, Hai Phong   Nhan su              1.5             1                    7000000             
+Hoang Dinh E         20/03/1992   Nam        555 Dai Lo P, Can Tho     Ke toan              2.0             7                    9000000             
+---------------------------------------------------

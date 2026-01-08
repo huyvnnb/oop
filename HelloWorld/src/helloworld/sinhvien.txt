@@ -1,0 +1,10 @@
+SV01,Nguyen Van A,20
+SV02,Tran Thi B,21
+SV03,Le Van C,22
+SV04,Pham Thi D,19
+SV05,Hoang Van E,23
+SV06,Nguyen Thi F,20
+SV07,Tran Van G,21
+SV08,Le Thi H,22
+SV09,Pham Van I,19
+SV10,Hoang Thi J,23

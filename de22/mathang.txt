@@ -1,0 +1,4 @@
+MONAN;M1;Bánh Mì;100;10000;true
+DOUONG;D1;Trà Sữa;200;25000;false
+MONAN;M2;Mỳ Tôm;100;10000;true
+DOUONG;D2;Trà đá;200;25000;true

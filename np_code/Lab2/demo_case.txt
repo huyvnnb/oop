@@ -1,0 +1,41 @@
+===USER AUTH===
+
+pytest .\tests\test_demo\test_user_login.py::test_login_check_status_code --headed --slowmo 700
+pytest .\tests\test_demo\test_user_login.py::test_login_user_not_exist --headed --slowmo 700
+
+===ADMIN AUTH===
+pytest .\tests\test_demo\test_admin_login.py::test_admin_login --headed --slowmo 700
+pytest .\tests\test_demo\test_admin_login.py::test_user_login_admin --headed --slowmo 700
+
+===EXPORT===
+pytest .\tests\test_demo\test_export.py::test_export_data_check_summary_field --headed --slowmo 700
+pytest .\tests\test_demo\test_export.py::test_export_data_check_summary_detail --headed --slowmo 700
+
+===TEST SEARCH===
+pytest .\tests\test_demo\test_search.py::test_search_feature_check_count --headed --slowmo 700 
+pytest .\tests\test_demo\test_search.py::test_search_feature_check_no_post --headed --slowmo 700 
+
+===APPROVE POST===
+pytest .\tests\test_demo\test_approve.py::test_approve_post_check_display --headed --slowmo 700 
+pytest .\tests\test_demo\test_approve.py::test_reject_post_check_display --headed --slowmo 700 
+
+===MULTI-LANGUAGE===
+pytest .\tests\test_demo\test_ml.py::test_ml_bar --headed --slowmo 700 
+
+
+
+
+
+
+pytest .\tests\test_demo\test_user_login.py::test_login_check_status_code --headed --slowmo 700
+pytest .\tests\test_demo\test_user_login.py::test_login_user_not_exist --headed --slowmo 700
+pytest .\tests\test_demo\test_admin_login.py::test_admin_login --headed --slowmo 700
+pytest .\tests\test_demo\test_admin_login.py::test_user_login_admin --headed --slowmo 700
+pytest .\tests\test_demo\test_export.py::test_export_data_check_summary_field --headed --slowmo 700
+pytest .\tests\test_demo\test_export.py::test_export_data_check_summary_detail --headed --slowmo 700
+pytest .\tests\test_demo\test_search.py::test_search_feature_check_count --headed --slowmo 700 
+pytest .\tests\test_demo\test_search.py::test_search_feature_check_no_post --headed --slowmo 700 
+pytest .\tests\test_demo\test_approve.py::test_approve_post_check_display --headed --slowmo 700 
+pytest .\tests\test_demo\test_approve.py::test_reject_post_check_display --headed --slowmo 700
+pytest .\tests\test_demo\test_ml.py::test_ml_bar --headed --slowmo 700 
+

@@ -1,0 +1,5 @@
+CH,1,Sach,20000,NXB Kim Dong,1
+CH,2,But Chi,3000,Thien Long,1
+XT,3,Mau,12000,ABC,2
+XT,4,Vo ghi,5000,XYZ,1
+CH,5,May tinh,500000,CASIO,12
